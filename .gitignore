@@ -1,0 +1,69 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+sunum_senaryosu.md
+konusma_kartlari.md
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database & Models
+*.db
+*.db-shm
+*.db-wal
+server/models/
+server/harrier_onnx/
+server/llama_cuda/
+
+# Environments & secrets
+.env
+.env.production
+.env.staging
+.env.development
+.env.local
+.env.electron
+
+# Release artifacts & Binaries
+release/
+release_build/
+*.pptx
+*.pdf
+server/build/
+server/dist/
+server/*.log
+server/*.txt
+
+# Temporary & Local presentation / build files
+extracted_notes.md
+public/gemma_e2b_vs_others.png
+public/hybrid_search_logic.png
+public/ai_pipeline_flowchart.png
+public/system_architecture.png
+server/*.spec
+
+

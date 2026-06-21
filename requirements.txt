@@ -1,0 +1,2 @@
+# Python backend (Harrier klasör düzenleme dahil yerel embedding için sentence-transformers gerekir).
+-r server/requirements.txt
